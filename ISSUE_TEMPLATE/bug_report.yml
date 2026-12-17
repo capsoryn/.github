@@ -1,0 +1,36 @@
+name: Bug report
+description: Something in Capsoryn doesn't work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Security problems go to the private reporting channel in SECURITY.md, not here.
+        Never paste API keys, keystores or a capsule that holds private data.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Commands from a clean `CAPSORYN_HOME`, if you can. The scripted `fake` model helps make it repeatable.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: version
+    attributes:
+      label: Output of `capsoryn version` and `capsoryn doctor`
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: events
+    attributes:
+      label: The last lines of the capsule's events.jsonl (optional)
+      description: Check them for anything private first.
+      render: json
